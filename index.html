@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Student Record Management</title>
+    <link rel="stylesheet" type="text/css" href="style.css">
+</head>
+<body>
+    <h1>Student Details</h1>
+    <form id="studrecord">
+        Student ID:<input type="text" id="stdid"><br>
+        Student Name:<input type="text" id="stdname"><br>
+        Age:<input type="number" id="stdage"><br>
+
+        <button>SUBMIT STUDENT RECORD</button>
+    </form>
+    <!-- To display error message and student details-->
+    <h2>Student Records</h2>
+    <div id="error" class="error"></div>
+    <!--ul is used to display appended student list-->
+    <ol id="studentList"></ol>
+    <script src="studmang.js"></script>
+</body>
+</html>
